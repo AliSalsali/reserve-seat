@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>جایگاه | رزرو صندلی</title>
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.theme ||
+      (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="./style.css" />
+  <body>
+    <div class="note flex wrap" style="justify-content:center">دموی آزمایشی · اطلاعات فقط در همین مرورگر ذخیره می‌شود. <button id="reset" class="link">شروع دوباره</button></div><header></header>
+    <main></main>
+    <dialog></dialog>
+    <div role="status" id="toast" hidden></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
